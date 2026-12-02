@@ -1,0 +1,43 @@
+[
+    {
+        "fecha": "2026-11-29T21:51:41",
+        "pregunta": "¿Para qué se utilizan los embeddings?",
+        "resultados": [
+            {
+                "id": 12,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 3,
+                "similitud": 0.4666,
+                "texto": "Embeddings y busqueda semantica\n\n\nLos embeddings representan textos mediante vectores numericos que permiten comparar\nsu significado.\n\nHugging Face dispone de modelos que pueden generar representaciones vectoriales del\ntexto.\n\nLa busqueda semantica permite recuperar fragmentos relevantes incluso cuando las\npalabras de una pregunta no coinciden exactamente con el documento."
+            },
+            {
+                "id": 10,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 1,
+                "similitud": 0.4326,
+                "texto": "Introduccion a RAG\n\n\nRAG significa Retrieval-Augmented Generation. Es una arquitectura que combina\nrecuperacion de informacion con generacion de texto.\n\nSu objetivo es mejorar las respuestas de un modelo de lenguaje utilizando documentos\nexternos.\n\nUn sistema RAG puede consultar manuales, informes, documentacion tecnica y otras\nfuentes de conocimiento."
+            },
+            {
+                "id": 2,
+                "documento": "documento_base.pdf",
+                "pagina": 1,
+                "similitud": 0.3743,
+                "texto": "ad con la asignatura.\n\n2. Redacción — Observado\n\nPredominan instrucciones imperativas que especifican herramienta, acción y resultado; algunos\npasos contienen formulaciones ambiguas.\n\nBaja — Corregir la puntuación del paso 7 (p. 6): \"elija “Fijar” es la referencia del ensamblaje\" une\ndos oraciones sin nexo. Separarlas y explicitar que la placa fija actúa como referencia.\n\n3. Ortografía — Observado\n\nLa terminología técnica y las unidades se mantienen consistentes; se detecta una errata puntual de"
+            },
+            {
+                "id": 13,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 4,
+                "similitud": 0.3029,
+                "texto": "Generacion de respuestas\n\n\nUn sistema RAG recupera fragmentos relevantes y los proporciona como contexto a un\nmodelo generativo de lenguaje.\n\nEl modelo utiliza ese contexto para construir una respuesta relacionada con la pregunta.\n\nLas respuestas deben asociarse con sus fuentes. Cuando no exista informacion suficiente,\nel sistema debe reconocer esa limitacion."
+            },
+            {
+                "id": 4,
+                "documento": "documento_base.pdf",
+                "pagina": 1,
+                "similitud": 0.2954,
+                "texto": "dimensionalmente el prototipo. Verifica tolerancias de ajuste\". El reporte solicitado corresponde al\nLaboratorio Virtual 2 con rúbrica y ponderación del 20 % (programa, pp. 4–5).\n\n5. Contenido teórico — Aprobado\n\nDistingue correctamente cota nominal, geometría obtenida del laminado, juegos, interferencias,\niteración CAD y límites de la simulación; declara los supuestos para costos y residuos. La verificación\nde la aplicación vigente de las referencias legales y de las interfaces requiere consult"
+            }
+        ]
+    }
+]

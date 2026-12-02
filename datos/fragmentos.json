@@ -1,0 +1,80 @@
+[
+    {
+        "id": 1,
+        "documento": "documento_base.pdf",
+        "pagina": 1,
+        "texto": "Revisión de PRM-19 Laboratorio Unidad 3\n\n1. Nombre del archivo — Observado\n\nLa portada y la descripción identifican PRM-19, \"Prototipado rápido y manufactura\" y la Unidad III,\nde acuerdo con el programa.\n\nBaja —  Incorporar   el  código  PRM-19   al  nombre  del  archivo  de   la  guía  (archivo\n\"U3_Guia_Laboratorio_Del_Ensamblaje_a_la_Validacion.docx\",  portada,  p.  1),  para mantener\ntrazabilidad con la asignatura.\n\n2. Redacción — Observado\n\nPredominan instrucciones imperativas que especifica"
+    },
+    {
+        "id": 2,
+        "documento": "documento_base.pdf",
+        "pagina": 1,
+        "texto": "ad con la asignatura.\n\n2. Redacción — Observado\n\nPredominan instrucciones imperativas que especifican herramienta, acción y resultado; algunos\npasos contienen formulaciones ambiguas.\n\nBaja — Corregir la puntuación del paso 7 (p. 6): \"elija “Fijar” es la referencia del ensamblaje\" une\ndos oraciones sin nexo. Separarlas y explicitar que la placa fija actúa como referencia.\n\n3. Ortografía — Observado\n\nLa terminología técnica y las unidades se mantienen consistentes; se detecta una errata puntual de"
+    },
+    {
+        "id": 3,
+        "documento": "documento_base.pdf",
+        "pagina": 1,
+        "texto": "La terminología técnica y las unidades se mantienen consistentes; se detecta una errata puntual de\ncomposición.\n\nBaja — Eliminar el espacio antes del paréntesis en \"0.1 ( k/2)\" del paso 21 (p. 11) y normalizar la\nexpresión matemática como \"0.1 mm (k/2)\".\n\n4. Congruencia con el plan de estudio — Aprobado\n\nLas seis fases reproducen los contenidos de la Unidad  III y responden al indicador \"Valida\ndimensionalmente el prototipo. Verifica tolerancias de ajuste\". El reporte solicitado corresponde al"
+    },
+    {
+        "id": 4,
+        "documento": "documento_base.pdf",
+        "pagina": 1,
+        "texto": "dimensionalmente el prototipo. Verifica tolerancias de ajuste\". El reporte solicitado corresponde al\nLaboratorio Virtual 2 con rúbrica y ponderación del 20 % (programa, pp. 4–5).\n\n5. Contenido teórico — Aprobado\n\nDistingue correctamente cota nominal, geometría obtenida del laminado, juegos, interferencias,\niteración CAD y límites de la simulación; declara los supuestos para costos y residuos. La verificación\nde la aplicación vigente de las referencias legales y de las interfaces requiere consult"
+    },
+    {
+        "id": 5,
+        "documento": "documento_base.pdf",
+        "pagina": 1,
+        "texto": "erificación\nde la aplicación vigente de las referencias legales y de las interfaces requiere consulta externa\nadicional.\n\n6. Ejemplos prácticos — Observado\n\nSe recalcularon satisfactoriamente el borde (3.298 mm), el apriete (0.10 mm), la intrusión de esquina\n(0.516 mm), los costos de dedo y soporte (0.35 y 0.36 USD), el balance (24.32 g) y el ahorro\npreventivo (4.45 g). No se ejecutaron las plataformas ni los archivos CAD/CAM.\n\nMedia — Precisar en el paso 19 (p. 10) cómo obtener los valores de C"
+    },
+    {
+        "id": 6,
+        "documento": "documento_base.pdf",
+        "pagina": 1,
+        "texto": "ormas ni los archivos CAD/CAM.\n\nMedia — Precisar en el paso 19 (p. 10) cómo obtener los valores de Cura y los diámetros inscritos\na partir de los códigos G; actualmente se ordena copiarlos de la Figura 5, no reproducir el\nprocedimiento de extracción o cálculo.\n\n7. Desarrollo del tema — Observado\n\nLa secuencia de seis fases conduce al reporte, sus anexos y las evidencias finales; depende de\narchivos y guías complementarias no adjuntados para esta revisión."
+    },
+    {
+        "id": 7,
+        "documento": "documento_base.pdf",
+        "pagina": 2,
+        "texto": "Media — Unificar el nombre del archivo del soporte V2: el escenario exige archivos versionados (p.\n5), pero el paso 30 (p. 13) solicita \"Soporte_del_motor.stl\". Indicar el nombre exacto versionado\nutilizado y su ruta en la carpeta del proyecto.\n\nMedia — Hacer autosuficiente el paso 23 (pp. 11–12): para las operaciones \"helical\", \"pocket\" y\n\"outline\" solo remite a \"los valores de la Unidad II\". Incorporar parámetros concretos o una referencia\ninequívoca al paso y tabla necesarios para reproducir"
+    },
+    {
+        "id": 8,
+        "documento": "documento_base.pdf",
+        "pagina": 2,
+        "texto": "orporar parámetros concretos o una referencia\ninequívoca al paso y tabla necesarios para reproducir el programa.\n\nMedia — Comprobar y poner a disposición los archivos STEP, STL, G-code, perfiles y fresas\nindicados en pp. 4–5, 9 y 11–17, así como las seis guías de la Unidad III. Al no estar adjuntos, no\nfue posible validar su existencia, contenidos ni compatibilidad con las instrucciones.\n\n8. Contenido visual — Observado\n\nLas once figuras están numeradas, referidas en el texto e identifican su fu"
+    },
+    {
+        "id": 9,
+        "documento": "documento_base.pdf",
+        "pagina": 2,
+        "texto": "nido visual — Observado\n\nLas once figuras están numeradas, referidas en el texto e identifican su fuente; ilustran flujo, cotas,\nerrores, ajustes y residuos.\n\nBaja — Ampliar o rehacer la tabla de la Figura 3 (p. 9): los criterios y métodos aparecen en letra\nmuy pequeña para su uso como plantilla de transcripción. Presentarla con mayor legibilidad o como\ntabla editable en el material de práctica."
+    },
+    {
+        "id": 10,
+        "documento": "introduccion_rag.pdf",
+        "pagina": 1,
+        "texto": "Introduccion a RAG\n\n\nRAG significa Retrieval-Augmented Generation. Es una arquitectura que combina\nrecuperacion de informacion con generacion de texto.\n\nSu objetivo es mejorar las respuestas de un modelo de lenguaje utilizando documentos\nexternos.\n\nUn sistema RAG puede consultar manuales, informes, documentacion tecnica y otras\nfuentes de conocimiento."
+    },
+    {
+        "id": 11,
+        "documento": "introduccion_rag.pdf",
+        "pagina": 2,
+        "texto": "Procesamiento documental\n\n\nEl procesamiento documental permite extraer texto de archivos PDF para su posterior\nanalisis.\n\nUna tecnica importante es el chunking, que divide el texto en fragmentos pequenos.\n\nLos fragmentos pueden conservar informacion sobre el nombre del documento y su pagina\nde origen."
+    },
+    {
+        "id": 12,
+        "documento": "introduccion_rag.pdf",
+        "pagina": 3,
+        "texto": "Embeddings y busqueda semantica\n\n\nLos embeddings representan textos mediante vectores numericos que permiten comparar\nsu significado.\n\nHugging Face dispone de modelos que pueden generar representaciones vectoriales del\ntexto.\n\nLa busqueda semantica permite recuperar fragmentos relevantes incluso cuando las\npalabras de una pregunta no coinciden exactamente con el documento."
+    },
+    {
+        "id": 13,
+        "documento": "introduccion_rag.pdf",
+        "pagina": 4,
+        "texto": "Generacion de respuestas\n\n\nUn sistema RAG recupera fragmentos relevantes y los proporciona como contexto a un\nmodelo generativo de lenguaje.\n\nEl modelo utiliza ese contexto para construir una respuesta relacionada con la pregunta.\n\nLas respuestas deben asociarse con sus fuentes. Cuando no exista informacion suficiente,\nel sistema debe reconocer esa limitacion."
+    }
+]

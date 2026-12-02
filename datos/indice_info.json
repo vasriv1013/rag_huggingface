@@ -1,0 +1,7 @@
+{
+    "modelo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "fragmentos": 13,
+    "dimensiones": 384,
+    "hash_fragmentos": "c0ba2a7a053bc2ad25b01a604cc800f962cd4fd9b693d6826207b9c0d19d20fe",
+    "normalizados": true
+}
